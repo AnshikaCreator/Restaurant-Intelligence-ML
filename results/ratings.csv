@@ -1,0 +1,7 @@
+Sample,Model,Test rows,RMSE,R2
+All rows,Train mean,1911,1.5090,-0.0004
+All rows,Tree,1911,0.3215,0.9546
+All rows,Tree + rating labels (leakage),1911,0.1713,0.9871
+Rated only,Train mean,1481,0.5561,-0.0001
+Rated only,Tree,1481,0.3646,0.5701
+Rated only,Tree + rating labels (leakage),1481,0.1991,0.8719
