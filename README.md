@@ -2,6 +2,8 @@
 
 **Anishka Sharma · Machine Learning Internship · Cognifyz Technologies**
 
+**⭐ If you found this project useful, consider giving it a star!**
+
 I explored three questions using 9,551 restaurant listings across 141 cities. How closely can a tree predict ratings? Which restaurants fit a diner's preferences? Can a model infer a restaurant's full cuisine list?
 
 ## Internship notebooks
@@ -44,3 +46,5 @@ python evaluate.py
 The script writes results/ratings.csv and prints cuisine diagnostics. To explore the original tasks, open the notebooks in VS Code with Jupyter support or install JupyterLab and select the same Python environment. Run cells in order. The random forest may require several GB of RAM.
 
 **Data** · Dataset.csv is the restaurant dataset supplied for the internship. Costs are in local currencies. The recommendation tool uses price tiers and makes no currency conversion.
+
+**⭐ If you found this project useful, consider giving it a star!**
